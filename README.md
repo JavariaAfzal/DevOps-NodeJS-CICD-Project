@@ -1,24 +1,22 @@
-\# DevOps Node.js CI/CD Project 🚀
+### Devops Node.js CI/CD project 🚀
 
 
 
-\## Project Overview
+#### &#x20;Project Overview
 
 
 
-This project demonstrates an end-to-end DevOps CI/CD workflow for a Node.js application.
+This project demonstrates an end-to-end CI/CD pipeline using Node.js, Docker, GitHub Actions, GitHub Container Registry, and Render.
 
 
 
-The goal of the project was to understand how application code can move from a GitHub repository through an automated CI/CD pipeline, into a Docker image, and finally to a live cloud deployment.
+The goal was to automate application deployment from code changes to a live application.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 
 
-\---
-
-
-
-\## Technologies Used
+#### &#x20;Technologies Used:-
 
 
 
@@ -26,9 +24,9 @@ The goal of the project was to understand how application code can move from a G
 
 \- Express.js
 
-\- Git \& GitHub
-
 \- Docker
+
+\- Git \& GitHub
 
 \- GitHub Actions
 
@@ -36,147 +34,91 @@ The goal of the project was to understand how application code can move from a G
 
 \- Render
 
-
-
-\---
-
-
-
-\## Project Workflow
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 
 
-Node.js Application → GitHub Repository → GitHub Actions → Docker Build → GHCR → Render → Live Application
+#### &#x20;Project Workflow:-
+
+&#x20; Node.js Application → GitHub Repository → GitHub Actions → Docker Build→   
+
+&#x20; GHCR Push → Render Deployment → Live Application
 
 
 
-\---
+##### &#x20;Features
 
+\- Dockerized Node.js application
 
+\- Automated CI/CD pipeline using GitHub Actions
 
-\## Features
+\- Automated Docker image build
 
-
-
-\- Simple Node.js Express application
-
-\- Dockerized application
-
-\- Automated CI/CD workflow using GitHub Actions
-
-\- Docker image build and publishing
-
-\- Docker image stored in GitHub Container Registry
+\- Docker image publishing using GitHub Container Registry
 
 \- Cloud deployment using Render
 
 \- Live publicly accessible application
 
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 
-\---
 
+#### &#x20;Learning Outcomes:-
 
 
-\## CI/CD Pipeline
 
+&#x20; During this project, I learned:
 
 
-Whenever changes are pushed to the GitHub repository, GitHub Actions runs the CI/CD workflow.
 
+\- Containerization using Docker
 
+\- Version control using Git and GitHub
 
-The workflow builds the Docker image and publishes the image to GitHub Container Registry (GHCR).
-
-
-
-The published Docker image is then used for deployment on Render.
-
-
-
-\---
-
-
-
-\## Docker
-
-
-
-The application is containerized using Docker with a custom Dockerfile.
-
-
-
-This allows the application to run in a consistent environment and makes it easier to deploy.
-
-
-
-\---
-
-
-
-\## Live Application
-
-
-
-The Node.js application is deployed and running on Render.
-
-
-
-\*\*Live Demo:\*\*
-
-
-
-https://devops-nodejs-cicd-project-latest.onrender.com
-
-
-
-\---
-
-
-
-\## Project Repository
-
-
-
-https://github.com/JavariaAfzal/DevOps-NodeJS-CICD-Project
-
-
-
-\---
-
-
-
-\## Learning Outcomes
-
-
-
-Through this project, I gained practical experience with:
-
-
-
-\- Git and GitHub
-
-\- Docker containerization
-
-\- GitHub Actions CI/CD
+\- CI/CD automation using GitHub Actions
 
 \- Docker image management
 
 \- GitHub Container Registry
 
-\- Cloud deployment
+\- Cloud deployment using Render
 
-\- Connecting different DevOps tools into an end-to-end workflow
+\- Building an end-to-end DevOps workflow
 
-
-
-\---
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 
 
-\## Conclusion
+#### &#x20;Live Application:-
 
 
 
-This project helped me understand how a real-world DevOps workflow connects source code management, automation, containerization, image registries, and cloud deployment into one continuous process.
+The Node.js application is successfully deployed and running on Render.
+
+
+
+###### Live Demo:-
+
+https://devops-nodejs-cicd-project-latest.onrender.com
+
+
+
+###### Project Repository:-
+
+The complete source code and CI/CD configuration are available on GitHub.
+
+
+
+###### GitHub Repository:-
+
+https://github.com/JavariaAfzal/DevOps-NodeJS-CICD-Project
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+###### 
+
+###### &#x20;Conclusion:-
+
+This project provided hands-on experience in building an end-to-end DevOps workflow, from source code management and CI/CD automation to Docker containerization and cloud deployment.
 
